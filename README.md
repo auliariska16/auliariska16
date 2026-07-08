@@ -1,16 +1,14 @@
-## Hi there 👋
+# Hi there, I'm a Web Developer! 👋
 
-<!--
-**auliariska16/auliariska16** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+A passionate Web Developer specializing in building robust back-end systems and dynamic web applications using PHP and SQL databases. I love solving problems, designing databases, and turning ideas into clean, functional code.
 
-Here are some ideas to get you started:
+## 🛠️ Tech Stack & Tools
+- Languages: PHP, JavaScript, HTML5, CSS3
+- Databases: MySQL / SQL
+- Tools: VS Code, Git & GitHub, XAMPP
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🚀 Featured Projects
+
+## 📫 How to Reach Me
+- 💼 Upwork: https://www.upwork.com/freelancers/~01743a605ec9909bb8?mp_source=share
+- ✉️ Email: auliariska1610@gmail.com
